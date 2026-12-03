@@ -4,11 +4,57 @@ Python • Computer Vision • AI Applications • Practical Problem Solving
 
 ## About Me
 
-I’m developing my skills in Python and applied AI by building projects that explore practical problems in food management, healthcare information, and sports analytics.
+I hold an Associate of Applied Science (AAS) in Artificial
+Intelligence and an Associate of Arts (AA) in English from
+Houston City College.
 
-My professional background includes team leadership, multi-location operations, and supporting users in educational environments. I bring that experience into technology through a customer-focused approach, clear communication, and a willingness to investigate problems and keep learning.
+I am currently pursuing a Bachelor of Applied Technology
+(BAT) in Artificial Intelligence & Robotics, with an
+expected graduation date of Spring 2028.
 
-This portfolio documents my work at different stages—from early rule-based prototypes to a trained image classifier and a collaborative AI capstone.
+My interests span artificial intelligence, software development,
+deep learning, robotics, computer vision, and creative technology.
+
+I develop applications that explore practical challenges in
+healthcare, food management, sports analytics, robotics,
+and interactive digital experiences.
+
+My professional background in leadership, multi-location
+operations, and educational environments brings a
+customer-focused and problem-solving perspective to my
+technical work.
+
+Combining my background in English with my technical education
+allows me to approach development through analytical thinking,
+creativity, communication, and storytelling.
+
+This portfolio showcases my academic achievements, independent
+projects, technical growth, and ongoing exploration of
+emerging technologies.
+
+My goal is to develop intelligent, practical, and creative
+solutions that make technology more accessible and useful.
+
+--
+
+## Education
+
+**Houston City College | Houston, Texas**
+
+### Bachelor of Applied Technology (BAT)
+- Artificial Intelligence & Robotics
+- Status: In Progress
+- Expected Graduation Spring 2028
+
+### Associate of Applied Science (AAS)
+- Artificial Intelligence
+- December 2026
+
+### Associate of Arts (AA)
+- English
+- May 2024
+
+
 
 ![AI Portfolio Showcase](assets/portfolio_showcase1.png)
 ![AI Portfolio Showcase](assets/portfolio_showcase2.png)
@@ -23,21 +69,31 @@ This portfolio documents my work at different stages—from early rule-based pro
 | 🥫 SmartPantry AI | Recipe recommendations and AI assistant integration | Collaborative capstone in development |
 | 🦷 Spartacus | Dental insurance information and application logic | Working rule-based prototype |
 | 🧠 Endometriosis | Text input and symptom awareness | Early-stage keyword-based prototype |
+| 🐾 PiDog Robotics | Robot programming, computer vision and cooperative robotics | Collaborative final project completed |
+| 📚 Storybook | Gamification, reading engagement and fantasy world-building | Concept and design phase |
 
 ---
 
 ## Technical Skills & Tools
 
-My experience comes from hands-on projects and continued learning.
+My experience comes from hands-on academic projects,
+independent development, and continued learning.
 
 - **Programming:** Python, SQL fundamentals
-- **Data:** Data cleaning and normalization, JSON, Python dictionaries
-- **Computer Vision:** PyTorch, torchvision, ResNet50, transfer learning
-- **Application Development:** Streamlit, API integration, rule-based logic
-- **Development Tools:** Git, GitHub, Google Colab, Jupyter Notebooks
-- **Development Practices:** Debugging, testing, technical documentation, AI-assisted development
+- **Data Management:** Data cleaning, normalization, JSON, Supabase
+- **Computer Vision:** PyTorch, torchvision, ResNet50, transfer learning, OpenCV
+- **Artificial Intelligence:** LLM integration, prompt engineering, AI agents, image recognition
+- **Application Development:** Streamlit, REST APIs, rule-based logic
+- **Robotics:** Raspberry Pi, SunFounder PiDog SDK, servo control, sensor integration, robotic behaviors
+- **Operating Systems & Networking:** Linux, Windows, SSH, UDP communication fundamentals
+- **Development Tools:** VS Code, Git, GitHub, Google Colab, Jupyter Notebooks
+- **Software Testing:** pytest, mocked API testing, integration testing, debugging
+- **Development Practices:** Technical documentation, version control, collaborative development, AI-assisted development
+- **Product Design:** Application planning, user experience, prototyping, gamification concepts
 
-I’m continuing to build experience with LLM integration, natural language processing, and evaluating AI application outputs.
+I continue to expand my knowledge of deep learning,
+intelligent agents, robotics, and practical AI applications
+through independent projects and experimentation.
 
 ---
 
@@ -120,6 +176,85 @@ This project does not diagnose endometriosis. Future work includes improving tex
 [![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://endometriosis-ai-eqwtqeuqnkzgrzh49pur85.streamlit.app/)
 
 ---
+---
+
+### 🐾 PiDog Robotics — Chorizo & PiDough: The Lost Star
+
+**Course:** ITAI 2374 — Robot Operating Systems & Platforms
+
+A collaborative robotics project exploring hardware assembly,
+robot programming, computer vision, sensor integration,
+and cooperative robotic behavior using SunFounder PiDog
+robots and Raspberry Pi 5.
+
+**My contributions include:**
+- Participating in robot assembly, configuration, and troubleshooting.
+- Developing Python scripts for robotic movements and behaviors.
+- Experimenting with camera tracking and voice interactions.
+- Developing an original story and scripted robotic performance.
+- Participating in collaborative robot testing and demonstrations.
+- Organizing technical documentation and project evidence.
+
+**Technologies:** Python, Raspberry Pi, Linux, OpenCV,
+SunFounder PiDog SDK, SSH, and GitHub.
+
+**Key learning outcomes:**
+- Understanding hardware and software integration.
+- Troubleshooting physical robotic systems.
+- Coordinating movement, audio, and sensor-based behavior.
+- Recognizing the limitations of autonomous robotic systems.
+
+**Current stage:** Completed academic project with documented
+demonstrations and experimental cooperative controllers.
+
+**Future improvements:** Synchronized robotic performances,
+more reliable object recognition, and autonomous coordination.
+
+This project was developed collaboratively by Groups 4 and 6
+at Houston City College.
+
+**Repository:** [PiDog Robotics](https://github.com/samirag2010/PiDog-Robot-OS-Platform-2374)
+
+**Project resources:**
+- [Python Scripts](https://github.com/samirag2010/PiDog-Robot-OS-Platform-2374/tree/main/Scripts)
+- [Technical Documentation](https://github.com/samirag2010/PiDog-Robot-OS-Platform-2374/tree/main/Documentation)
+- [Demonstration Videos](https://github.com/samirag2010/PiDog-Robot-OS-Platform-2374/tree/main/Videos)
+
+---
+
+## Independent Projects in Development
+
+### 📚 Storybook — Reading & Fantasy World-Building
+
+An original application concept that combines reading,
+gamification, and interactive fantasy world-building.
+
+The project explores how real-world reading achievements
+can translate into digital rewards and personalized
+fantasy environments.
+
+**Planned features:**
+- Personal reading library and progress tracking.
+- Support for physical books, ebooks, and audiobooks.
+- Gamified reading achievements and collectible rewards.
+- Interactive fantasy world customization.
+- Personalized reading experiences.
+
+**Development objectives:**
+- Application architecture and database design.
+- Gamification and reward-system logic.
+- Interactive user interface development.
+- Exploration of AI-powered personalization.
+
+**Current stage:** Concept development and design.
+
+**Next milestone:** Develop a minimum viable product (MVP).
+
+This is an independent personal project that I intend
+to continue developing beyond my academic program.
+
+---
+
 
 ## Current Focus
 
