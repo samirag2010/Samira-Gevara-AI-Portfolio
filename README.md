@@ -117,24 +117,59 @@ A computer vision application that classifies soccer images into five play categ
 
 ---
 
-### 🥫 SmartPantry AI — Food Management Assistant
+### 🥫 SmartPantry AI — Intelligent Food Management Platform
 
-A collaborative capstone designed to combine pantry inventory, expiration and storage information, recall checks, and recipe recommendations.
+**Course:** ITAI 2277 — AI Applications Capstone
+
+A collaborative AI-powered household food management application
+designed to reduce food waste, improve food safety awareness,
+and simplify pantry management and meal planning.
+
+**My role:** Team Lead, Lead Developer & System Integrator
 
 **My contributions include:**
-- Developing Python ingredient matching and normalization.
-- Implementing weighted recipe ranking based on pantry coverage and expiration priority.
-- Developing Spoonacular API requests and examining recipe responses.
-- Comparing recipe APIs and LLM options, including usage costs.
-- Working on AI assistant integration and assisting with development and testing across project components.
+- Application architecture and end-to-end system integration.
+- AI-powered food image recognition using OpenAI.
+- Development of Mochi, a conversational AI kitchen assistant.
+- Spoonacular API integration and recipe recommendation logic.
+- Supabase authentication and persistent pantry management.
+- Barcode processing and product identification refinement.
+- Food storage calculations and source-based guidance.
+- Food recall screening and recommendation safeguards.
+- Frontend development and user experience design.
+- Automated testing, debugging, deployment, and documentation.
+- Project leadership and technical development coordination.
 
-I am also taking responsibility for image recognition, which is planned and has not yet been implemented.
+**Technologies:** Python, Streamlit, OpenAI API, OpenCV,
+Spoonacular, Open Food Facts, Supabase, PostgreSQL, pytest,
+Jupyter Notebooks, and GitHub.
 
-**Current stage:** In development. The recipe ranking baseline is rule-based, while AI assistant integration and broader application testing are ongoing.
+**Documented results:**
+- 471 automated tests and 3 subtests passed with zero failures.
+- 25 of 25 selected food images correctly identified.
+- Six integrated application pages.
+- Persistent, authenticated pantry management.
+- Eight research and development notebooks.
+- Successfully deployed application.
 
-This is a team project; the repository includes work contributed by multiple team members.
+**Key learning outcomes:**
+- Integrating AI models into practical software applications.
+- Designing modular application architecture.
+- Managing external APIs and cloud databases.
+- Implementing responsible AI and data validation safeguards.
+- Developing automated testing and regression testing workflows.
+- Leading collaborative technical development.
+
+**Current stage:** Completed academic capstone with a functional,
+integrated prototype and continued independent development planned.
+
+This project was developed collaboratively at Houston City College.
+Individual team contributions are documented in the project repository.
 
 **Repository:** [SmartPantry AI](https://github.com/SmartPantry-AI/smartpantry-ai)
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://smartpantry-ai-demo.streamlit.app/)
+
 
 ---
 
