@@ -2,6 +2,9 @@
 
 Python • Computer Vision • AI Applications • Practical Problem Solving
 
+[![View Portfolio Presentation](https://img.shields.io/badge/View-Portfolio_Presentation-2563EB?style=for-the-badge)](presentation/SamiraGevara_Portfolio.pdf)
+
+
 ## About Me
 
 I hold an Associate of Applied Science (AAS) in Artificial
