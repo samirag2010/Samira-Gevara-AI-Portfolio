@@ -57,11 +57,6 @@ solutions that make technology more accessible and useful.
 - English
 - May 2024
 
-
-
-![AI Portfolio Showcase](assets/portfolio_showcase1.png)
-![AI Portfolio Showcase](assets/portfolio_showcase2.png)
-
 ---
 
 ## Projects at a Glance
