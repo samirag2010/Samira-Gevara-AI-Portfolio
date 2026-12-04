@@ -4,6 +4,10 @@ Python • Computer Vision • AI Applications • Practical Problem Solving
 
 [![View Portfolio Presentation](https://img.shields.io/badge/View-Portfolio_Presentation-2563EB?style=for-the-badge)](presentation/SamiraGevara_Portfolio.pdf)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samira-gevara)
+[![Email](https://img.shields.io/badge/Email-Contact-555555?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samirad2012@hotmail.com)
+
+
 ### Explore My Projects
 
 [SmartPantry AI](https://github.com/SmartPantry-AI/smartpantry-ai) •
@@ -16,36 +20,22 @@ Python • Computer Vision • AI Applications • Practical Problem Solving
 
 ## About Me
 
-I hold an Associate of Applied Science (AAS) in Artificial
-Intelligence and an Associate of Arts (AA) in English from
-Houston City College.
+I am an Applied AI developer with an Associate of Applied
+Science in Artificial Intelligence and an Associate of Arts
+in English from Houston City College. I am currently pursuing
+a Bachelor of Applied Technology in Artificial Intelligence
+& Robotics, with an expected graduation date of Spring 2028.
 
-I am currently pursuing a Bachelor of Applied Technology
-(BAT) in Artificial Intelligence & Robotics, with an
-expected graduation date of Spring 2028.
+My work focuses on building practical AI applications,
+intelligent agents, computer vision systems, and robotics
+solutions. My professional background in leadership and
+multi-location operations brings a problem-solving and
+customer-focused perspective to technical development.
 
-My interests span artificial intelligence, software development,
-deep learning, robotics, computer vision, and creative technology.
-
-I develop applications that explore practical challenges in
-healthcare, food management, sports analytics, robotics,
-and interactive digital experiences.
-
-My professional background in leadership, multi-location
-operations, and educational environments brings a
-customer-focused and problem-solving perspective to my
-technical work.
-
-Combining my background in English with my technical education
-allows me to approach development through analytical thinking,
-creativity, communication, and storytelling.
-
-This portfolio showcases my academic achievements, independent
-projects, technical growth, and ongoing exploration of
-emerging technologies.
-
-My goal is to develop intelligent, practical, and creative
-solutions that make technology more accessible and useful.
+Combining technical knowledge with creativity, analytical
+thinking, and storytelling, I aim to become an AI Architect
+and develop intelligent, reliable, and accessible technology
+that addresses real-world challenges.
 
 ---
 
@@ -68,13 +58,11 @@ solutions that make technology more accessible and useful.
 
 ---
 
-## Projects at a Glance
-
 | Project | Focus | Current Stage |
 |---|---|---|
-| ⚽ GOATVision | Computer vision and transfer learning | Working image-classification prototype |
 | 🥫 SmartPantry AI | Applied AI, intelligent assistants and full-system integration | Completed capstone / deployed prototype |
 | 🦷 Spartacus | AI agents, tool execution and dental benefits automation | Functional AI agent prototype |
+| ⚽ GOATVision | Computer vision and transfer learning | Working image-classification prototype |
 | 🧠 Endometriosis | Text input and symptom awareness | Early-stage keyword-based prototype |
 | 🐾 PiDog Robotics | Robot programming, computer vision and cooperative robotics | Collaborative final project completed |
 | 📚 Storybook | Gamification, reading engagement and fantasy world-building | Concept and design phase |
@@ -105,22 +93,6 @@ through independent projects and experimentation.
 ---
 
 ## Featured Projects
-
-### ⚽ GOATVision — Soccer Play Classifier
-
-A computer vision application that classifies soccer images into five play categories using ResNet50 transfer learning, PyTorch, and Streamlit.
-
-**My work includes:**
-- Curating and cleaning a custom soccer-image dataset.
-- Developing and experimenting with the transfer-learning workflow.
-- Evaluating model predictions and confusion between similar categories.
-- Building an interface that displays predictions and class probabilities.
-
-**Current stage:** Working prototype. The project reports 82.14% validation accuracy on a small dataset; broader generalization remains a limitation. Experimental video support classifies one extracted frame.
-
-**Repository:** [GOATVision](https://github.com/samirag2010/GOATVision)
-
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://goatvision-soccer.streamlit.app/)
 
 ---
 
@@ -228,6 +200,24 @@ does not verify actual insurance benefits or guarantee coverage.
 **Repository:** [Spartacus](https://github.com/samirag2010/spartacus-dental-ai)
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://spartacus-dental-ai.streamlit.app/)
+
+---
+
+### ⚽ GOATVision — Soccer Play Classifier
+
+A computer vision application that classifies soccer images into five play categories using ResNet50 transfer learning, PyTorch, and Streamlit.
+
+**My work includes:**
+- Curating and cleaning a custom soccer-image dataset.
+- Developing and experimenting with the transfer-learning workflow.
+- Evaluating model predictions and confusion between similar categories.
+- Building an interface that displays predictions and class probabilities.
+
+**Current stage:** Working prototype. The project reports 82.14% validation accuracy on a small dataset; broader generalization remains a limitation. Experimental video support classifies one extracted frame.
+
+**Repository:** [GOATVision](https://github.com/samirag2010/GOATVision)
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://goatvision-soccer.streamlit.app/)
 
 ---
 
