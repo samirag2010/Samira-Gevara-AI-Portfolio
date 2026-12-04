@@ -9,7 +9,7 @@ professional aspirations toward becoming an AI Architect.
 ## Presentation
 
 - [View Portfolio Presentation (PDF)](SamiraGevara_Portfolio.pdf)
-- [Download PowerPoint Presentation](SamiraGevara_Portfolio.pptx)
+
 
 ## Featured Projects
 
