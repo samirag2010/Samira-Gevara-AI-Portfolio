@@ -4,6 +4,15 @@ Python • Computer Vision • AI Applications • Practical Problem Solving
 
 [![View Portfolio Presentation](https://img.shields.io/badge/View-Portfolio_Presentation-2563EB?style=for-the-badge)](presentation/SamiraGevara_Portfolio.pdf)
 
+### Explore My Projects
+
+[SmartPantry AI](https://github.com/SmartPantry-AI/smartpantry-ai) •
+[Spartacus](https://github.com/samirag2010/spartacus-dental-ai) •
+[GOATVision](https://github.com/samirag2010/GOATVision) •
+[Endometriosis AI](https://github.com/samirag2010/Endometriosis-AI) •
+[PiDog Robotics](https://github.com/samirag2010/PiDog-Robot-OS-Platform-2374)
+
+---
 
 ## About Me
 
