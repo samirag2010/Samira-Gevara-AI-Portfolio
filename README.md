@@ -67,7 +67,7 @@ solutions that make technology more accessible and useful.
 |---|---|---|
 | ⚽ GOATVision | Computer vision and transfer learning | Working image-classification prototype |
 | 🥫 SmartPantry AI | Applied AI, intelligent assistants and full-system integration | Completed capstone / deployed prototype |
-| 🦷 Spartacus | Dental insurance information and application logic | Working rule-based prototype |
+| 🦷 Spartacus | AI agents, tool execution and dental benefits automation | Functional AI agent prototype |
 | 🧠 Endometriosis | Text input and symptom awareness | Early-stage keyword-based prototype |
 | 🐾 PiDog Robotics | Robot programming, computer vision and cooperative robotics | Collaborative final project completed |
 | 📚 Storybook | Gamification, reading engagement and fantasy world-building | Concept and design phase |
@@ -172,18 +172,51 @@ Individual team contributions are documented in the project repository.
 
 ---
 
-### 🦷 Spartacus — Dental Insurance Assistant
+### 🦷 Spartacus — Dental Benefits AI Agent
 
-A Python and Streamlit prototype exploring a simpler way to present dental procedure information.
+An educational AI application designed to interpret dental
+insurance questions, retrieve fictional policy information,
+and calculate estimated patient and insurance costs.
 
-**My work includes:**
-- Building the interactive interface.
-- Organizing predefined procedure information in Python dictionaries.
-- Separating lookup logic from the interface.
-- Normalizing inputs and handling unsupported procedure codes.
-- Displaying structured demonstration results and their limitations.
+Originally developed as an independent rule-based prototype,
+Spartacus was expanded into an AI agent through a collaborative
+Deep Learning assignment with Chrishandra Lewich (Group C&S).
 
-**Current stage:** Working rule-based prototype. Coverage ranges and approval categories are predefined demonstration values. Provider names do not change the results, and the application does not verify policies, calculate actual patient costs, or use an LLM.
+**Development contributions:**
+- Original Python and Streamlit application development.
+- Dental procedure lookup and structured insurance logic.
+- Natural-language interpretation using OpenAI.
+- Planning and execution agent architecture.
+- Tool-based benefits lookup and cost calculations.
+- Session memory for conversational follow-up requests.
+- Reward-based adaptation of response styles.
+- Automated testing and technical documentation.
+
+**Technologies:** Python, Streamlit, OpenAI API, JSON,
+structured outputs, Python Decimal, and Google Colab.
+
+**Documented results:**
+- 26 successful automated validation checks.
+- Two successful live AI evaluation scenarios.
+- Conversational memory supporting follow-up requests.
+- Scripted demonstration mode without an API key.
+
+**Key learning outcomes:**
+- AI agent architecture and tool execution.
+- Structured language model outputs.
+- Conversational context and session memory.
+- Reinforcement-learning-inspired feedback mechanisms.
+- Separation of AI interpretation from deterministic calculations.
+- Responsible AI development and validation.
+
+**Current stage:** Functional educational AI agent prototype.
+
+**Future improvements:** Verified insurance policy integration,
+retrieval-augmented generation (RAG), persistent data storage,
+and expanded benefits calculation capabilities.
+
+All insurance policy information is fictional. Spartacus
+does not verify actual insurance benefits or guarantee coverage.
 
 **Repository:** [Spartacus](https://github.com/samirag2010/spartacus-dental-ai)
 
@@ -288,14 +321,16 @@ to continue developing beyond my academic program.
 
 ---
 
-
 ## Current Focus
 
-- Integrating and testing the SmartPantry AI assistant.
-- Improving project documentation and reproducibility.
-- Strengthening Python, debugging, and software development fundamentals.
-- Expanding my understanding of computer vision and language-based applications.
-- Clearly evaluating and communicating what each prototype can and cannot do.
+- Continuing SmartPantry AI development beyond the academic capstone.
+- Expanding Spartacus into a more comprehensive dental benefits assistant.
+- Exploring video-based computer vision and object detection with GOATVision.
+- Strengthening my understanding of deep learning and intelligent agents.
+- Exploring autonomous and cooperative robotic systems.
+- Developing Storybook as an independent creative technology project.
+- Strengthening software engineering, database design, and application architecture.
+- Pursuing professional opportunities in AI and software development.
 
 ---
 
