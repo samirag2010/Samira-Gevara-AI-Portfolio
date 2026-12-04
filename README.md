@@ -35,7 +35,7 @@ emerging technologies.
 My goal is to develop intelligent, practical, and creative
 solutions that make technology more accessible and useful.
 
---
+---
 
 ## Education
 
@@ -66,7 +66,7 @@ solutions that make technology more accessible and useful.
 | Project | Focus | Current Stage |
 |---|---|---|
 | ⚽ GOATVision | Computer vision and transfer learning | Working image-classification prototype |
-| 🥫 SmartPantry AI | Recipe recommendations and AI assistant integration | Collaborative capstone in development |
+| 🥫 SmartPantry AI | Applied AI, intelligent assistants and full-system integration | Completed capstone / deployed prototype |
 | 🦷 Spartacus | Dental insurance information and application logic | Working rule-based prototype |
 | 🧠 Endometriosis | Text input and symptom awareness | Early-stage keyword-based prototype |
 | 🐾 PiDog Robotics | Robot programming, computer vision and cooperative robotics | Collaborative final project completed |
@@ -170,7 +170,6 @@ Individual team contributions are documented in the project repository.
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://smartpantry-ai-demo.streamlit.app/)
 
-
 ---
 
 ### 🦷 Spartacus — Dental Insurance Assistant
@@ -210,7 +209,6 @@ This project does not diagnose endometriosis. Future work includes improving tex
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://endometriosis-ai-eqwtqeuqnkzgrzh49pur85.streamlit.app/)
 
----
 ---
 
 ### 🐾 PiDog Robotics — Chorizo & PiDough: The Lost Star
